@@ -23,8 +23,8 @@ $$r = \alpha \pm \beta i \quad (\beta \neq 0)$$
 $$r = \rho (\cos\theta \pm i\sin\theta)$$
 其中:半徑： $\rho = \sqrt{\alpha^2 + \beta^2}$ 角度： $\theta$ 滿足 $\cos\theta = \frac{\alpha}{\rho}$ 且 $\sin\theta = \frac{\beta}{\rho}$利用棣美弗定理與尤拉公式展開並重新整理常數後，實數形式的通解為：  
 $$a_n = \rho^n \left( C_1 \cos(n\theta) + C_2 \sin(n\theta) \right)$$  
-（也可以合併寫成相位形式：$a_n = A \rho^n \cos(n\theta + \phi$)
-表示週期性震盪與阻尼波，只要特徵方程式出現虛根，就代表這個系統內部存在能量轉換機制（例如動能與位能互換、電感與電容充放電。
+（也可以合併寫成相位形式：$`a_n = A \rho^n \cos(n\theta + \phi)`$)  
+表示週期性震盪與阻尼波，只要特徵方程式出現虛根，就代表這個系統內部存在能量轉換機制（例如動能與位能互換、電感與電容充放電)。
 1. 幅角 $\theta$ $\rightarrow$ : 震盪頻率
 2. 半徑 $\rho$ $\rightarrow$ 振幅包絡線與穩定度
    - $\rho < 1$（欠阻尼震盪）： 系統一邊來回震盪，一邊消耗能量，振幅越來越小，最終停在平衡點 $0$
