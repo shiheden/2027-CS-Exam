@@ -3,7 +3,7 @@
 1. 全零列置底
 2. Leading Entry右移，下一列的首位非$0$數字必須在上一位右邊
 3. Leadind Entry == 1
-4. Leadind Entry 上下皆為0(整個column只有Leading Entry自己非0)
+4. Leadind Entry 上下皆為0(整個column只有Leading Entry自己非0)  
 $$
 \begin{bmatrix}
 1 & -3 & 0 & 2 & 0 & 7\\
