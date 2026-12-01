@@ -1,4 +1,19 @@
 # 線性代數
+## reduse row echelon form (RREF)
+1. 全零列置底
+2. Leading Entry右移，下一列的首位非$0$數字必須在上一位右邊
+3. Leadind Entry == 1
+4. Leadind Entry 上下皆為0(整個column只有Leading Entry自己非0)
+$$
+\begin{bmatrix}
+1 & -3 & 0 & 2 & 0 & 7\\
+0 & 0 & 1 & 6 & 0 & 9 \\
+0 & 0 & 0 & 0 & 1 & 2 \\
+0 & 0 & 0 & 0 & 0 & 0  
+\end{bmatrix}
+$$
+
+
 ## 特徵方程式解遞迴式
 $`a_n = c_0a_{n-1} + c_1a_{n-2}`$  
 帶入$`a_n = \lambda ^n`$，解$`\lambda`$
